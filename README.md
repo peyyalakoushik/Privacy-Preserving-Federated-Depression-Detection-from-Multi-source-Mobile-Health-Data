@@ -1,0 +1,2 @@
+# Privacy-Preserving-Federated-Depression-Detection-from-Multi-source-Mobile-Health-Data
+This project aims to detect early signs of depression using multi-source mobile data such as user activity, sensor inputs, and behavioral patterns. Unlike traditional centralized machine learning approaches, it leverages federated learning to train models across multiple devices without sharing raw personal data, ensuring privacy preservation.
